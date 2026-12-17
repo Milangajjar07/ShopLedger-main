@@ -1,0 +1,12 @@
+node_modules/
+coverage/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.bak
+*.log
+npm-debug.log*
+data/*.tmp.json
+data/*.local.json
+data/*.smoke.json

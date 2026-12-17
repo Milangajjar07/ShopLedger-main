@@ -1,0 +1,18 @@
+{
+  "name": "shopledger",
+  "version": "0.8.4",
+  "description": "Demo point-of-sale, inventory, Khata ledger, and GST invoicing app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file=.env server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24.10.0"
+  },
+  "author": "Rohit <rohit@shopledger.invalid>",
+  "license": "ISC",
+  "dependencies": {
+    "express": "4.22.3"
+  }
+}
