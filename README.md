@@ -32,7 +32,7 @@ Start the app:
 npm start
 ```
 
-By default it binds only to `127.0.0.1:3000`. Open [http://127.0.0.1:3000](http://127.0.0.1:3000). Synthetic demo reads work without signing in. The UI asks for the admin token only when an admin-only action is requested. Order placement/cancellation, Khata settlements, full database export, and printable invoices remain protected; the token is kept in the browser session and is never embedded in frontend files or URLs. `HOST` and `PORT` can be overridden in `.env`; exposing the app beyond localhost requires HTTPS, network controls, and an explicit security review.
+The start script loads `.env` when it exists and starts normally when it does not. Render supplies `PORT`; the server uses `HOST` when set and otherwise binds `0.0.0.0` for hosted access. Locally, `.env.example` sets `HOST=127.0.0.1`; open [http://127.0.0.1:3000](http://127.0.0.1:3000). Synthetic demo reads work without signing in. The UI asks for the admin token only when an admin-only action is requested. Order placement/cancellation, Khata settlements, full database export, and printable invoices remain protected; the token is kept in the browser session and is never embedded in frontend files or URLs. Exposing this app publicly requires HTTPS, network controls, and an explicit security review.
 
 ## Tests
 
